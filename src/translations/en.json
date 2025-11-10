@@ -1,0 +1,349 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "team": "Officials",
+    "schemes": "Schemes & Programs",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Gram Panchayat Shedgewadi",
+    "subtitle1": "Together, Let's Make Shedgewadi Bright",
+    "description1": "Services and schemes for the development of our village",
+    "title2": "Farmers' Village",
+    "subtitle2": "Agriculture and Development",
+    "description2": "Modern facilities and schemes for agriculture",
+    "title3": "Our Shedgewadi",
+    "subtitle3": "Tradition and Progress",
+    "description3": "Participate in the development of the village",
+    "moreInfo": "More Info",
+    "contactUs": "Contact Us"
+  },
+  "about": {
+    "title": "About Us",
+    "villageInfo": "Village Information",
+    "moreInfo": "More Info",
+    "establishment": "Gram Panchayat Establishment",
+    "population": "Population",
+    "male": "Male",
+    "female": "Female",
+    "families": "Number of Families",
+    "voters": "Number of Voters",
+    "area": "Total Area",
+    "tvLicense": "TV License Field",
+    "anganwadi": "Anganwadi",
+    "shilpaParishad": "Shilpa Parishad",
+    "postOffice": "Post Office",
+    "talathiOffice": "Talathi Office",
+    "healthCenter": "Health Sub-Center",
+    "grinding": "Grinding Kajeleshan",
+    "publicToilet": "Public Toilet",
+    "para1": "Shedgewadi is a beautiful and peaceful village located in the heart of Shirala taluka in Sangli district of Maharashtra. The specialty of this village is that it is rich in nature and greenery, water sources and natural beauty can be easily seen here. The culture of Shedgewadi village is based on traditional Marathi lifestyle, where festivals, celebrations and social events are celebrated with great joy.",
+    "para2": "The people of the village are mainly engaged in agriculture and related enterprises. Along with agriculture, various small industries and handicrafts are part of the lives of the people of this region. A sense of unity is clearly felt in the village and the people in the community are always ready to help each other.",
+    "para3": "Education is also emphasized in Shedgewadi. Z.P. School Shedgewadi is the primary school in the village and provides quality education to students. Also, the availability of social and spiritual centers like Brahma Kumaris Rajyog Meditation Center provides spiritual and health benefits to the people of the village. Moreover, there is a large main market in the village, which provides essential goods to the local and surrounding people.",
+    "para4": "The village is located only 27 km away from Shirala headquarters and about 90 km away from Sangli district headquarters. This location connects the village well with the city and provides basic facilities to the residents here. Also, it is a major village on the Chandoli-Karad-Malkapur road.",
+    "para5": "Shedgewadi is an ideal village for people living in the lap of nature, where one can experience rural life, as well as modern facilities and education are also available. The people living here preserve their culture, festivals and traditions with great love and welcome everyone to the village from the heart.",
+    "vision": "Vision",
+    "visionText": "Shedgewadi – To make an ideal village on the path of sustainable development with nature and culture, where every resident lives a happy, educated and progressive life.",
+    "mission": "Mission",
+    "missionText": "To make Shedgewadi an ideal village of education, development and comprehensive empowerment."
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "scheme1": {
+      "title": "Pradhan Mantri Awas Yojana",
+      "description": "This scheme provides financial assistance to homeless or families living in kutcha houses in rural areas to build pucca houses. The house includes facilities like toilet, kitchen, electricity and clean water."
+    },
+    "scheme2": {
+      "title": "Mahatma Gandhi NREGA",
+      "description": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) is a scheme that guarantees work to needy people in rural areas. This scheme ensures employment generation, economic stability, social inclusion and rural development."
+    },
+    "scheme3": {
+      "title": "Swachh Bharat Mission",
+      "description": "Swachh Bharat Mission is a national scheme of the Government of India, which is implemented to improve sanitation, build toilets, improve waste management and increase public awareness."
+    },
+    "scheme4": {
+      "title": "Mid Day Meal",
+      "description": "Mid-Day Meal Scheme is a Government of India scheme that provides nutritious food to school children, which increases school attendance, improves nutrition and ensures physical and mental development of children."
+    }
+  },
+  "schemesPage": {
+    "pageTitle": "Schemes & Programs",
+    "pageSubtitle": "Complete information about various schemes and programs of Gram Panchayat Shedgewadi",
+    "implementedSchemes": "Implemented Schemes & Programs",
+    "implementedSchemesDesc": "Various schemes and initiatives implemented for the overall development of the village are presented here. The purpose of each initiative is to raise the standard of living of the villagers and ensure the overall development of the village.",
+    "ourGoal": "Our Goal",
+    "ourGoalText": "To raise the standard of living of the villagers and achieve overall development of the village by providing benefits of government schemes to every citizen",
+    "implementedSchemesLabel": "Implemented Schemes",
+    "implementedSchemesSubLabel": "Initiatives for the development of villagers",
+    "moreInfo": "More Information",
+    "moreInfoBtn": "View More Information",
+    "features": {
+      "ruralDev": "Rural Development and Infrastructure",
+      "employment": "Employment Generation and Economic Empowerment",
+      "education": "Education and Skill Development",
+      "health": "Health and Sanitation Improvement",
+      "environment": "Environmental Protection and Water Conservation"
+    },
+    "schemesList": {
+      "scheme1": {
+        "title": "Chief Minister's Comprehensive Rural Development Campaign 2025-26",
+        "shortDesc": "Integrated approach to rural development",
+        "description": "An integrated approach to rural development, which includes infrastructure, education, health, employment, social security and environmental protection.",
+        "category": "Rural Development"
+      },
+      "scheme2": {
+        "title": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+        "shortDesc": "Employment Guarantee Scheme",
+        "description": "Under this scheme, rural families are guaranteed employment for at least 100 days a year. This scheme ensures employment generation, economic stability, social inclusion and rural development.",
+        "category": "Employment"
+      },
+      "scheme3": {
+        "title": "Housing Scheme for Disabled",
+        "shortDesc": "Housing for the disabled",
+        "description": "A scheme implemented to provide housing facilities to disabled persons.",
+        "category": "Social Welfare"
+      },
+      "scheme4": {
+        "title": "District Annual Plan Maintenance",
+        "shortDesc": "District level planning",
+        "description": "Preparation and maintenance of annual plan at district level.",
+        "category": "Planning"
+      },
+      "scheme5": {
+        "title": "15th Finance Commission",
+        "shortDesc": "Financial Decentralization",
+        "description": "Distribution of funds to Gram Panchayats as per the recommendations of the Fifteenth Finance Commission.",
+        "category": "Finance"
+      },
+      "scheme6": {
+        "title": "Sant Gadge Baba Gram Swachhata Abhiyan",
+        "shortDesc": "Rural Sanitation Award",
+        "description": "Scheme for sanitation improvement and award distribution in rural areas.",
+        "category": "Sanitation"
+      },
+      "scheme7": {
+        "title": "Jal Jeevan Mission",
+        "shortDesc": "Tap connection in every home",
+        "description": "A scheme to provide tap connection of clean drinking water in every rural household.",
+        "category": "Water Conservation"
+      },
+      "scheme8": {
+        "title": "Majhi Vasundhara Abhiyan",
+        "shortDesc": "Environmental Conservation",
+        "description": "A scheme implemented for environmental protection, tree plantation and creation of green Maharashtra.",
+        "category": "Environment"
+      },
+      "scheme9": {
+        "title": "Scheduled Caste and Neo-Buddhist Component Scheme",
+        "shortDesc": "Inclusive Development",
+        "description": "Special scheme for the development of Scheduled Caste and Neo-Buddhist community.",
+        "category": "Inclusive Development"
+      },
+      "scheme10": {
+        "title": "Swachh Bharat Abhiyan",
+        "shortDesc": "National Cleanliness Campaign",
+        "description": "Swachh Bharat Abhiyan is a national scheme of the Government of India, which is implemented to improve sanitation, build toilets, improve waste management and increase public awareness.",
+        "category": "Sanitation"
+      }
+    }
+  },
+  "team": {
+    "title": "Gram Panchayat Officials",
+    "subtitle": "Our dedicated officials and staff",
+    "sarpanch": "Sarpanch",
+    "upSarpanch": "Up-Sarpanch",
+    "gpOfficer": "Gram Panchayat Officer",
+    "revenueOfficer": "Gram Revenue Officer"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with us and share your thoughts",
+    "formTitle": "Fill the Form Below",
+    "formDescription": "Share your feedback and thoughts about the development of the village. Please fill out the form below to send us your suggestions, complaints, or feedback.",
+    "name": "Name",
+    "namePlaceholder": "Enter your name",
+    "phone": "Mobile Number",
+    "phonePlaceholder": "Enter mobile number",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "subject": "Subject",
+    "subjectPlaceholder": "Nature of complaint",
+    "message": "Your Complaint/Message",
+    "messagePlaceholder": "Write your message here...",
+    "submit": "Submit",
+    "thankYou": "Thank You!",
+    "successMessage": "Your message has been sent successfully.",
+    "visitUs": "Visit Gram Panchayat",
+    "emailUs": "Email Us",
+    "callUs": "Call Us",
+    "address": "Shedgewadi Po. Nathwade Taluka Shirala District Sangli 415405"
+  },
+  "footer": {
+    "tagline": "Together, Let's Make Shedgewadi Bright",
+    "mission": "Our mission is to achieve comprehensive and sustainable development of Shedgewadi by providing excellent services to every citizen of the village.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "phoneNumbers": "Phone Numbers",
+    "office": "G.P. Office",
+    "followUs": "Follow Us",
+    "copyright": "© 2025 Gram Panchayat Shedgewadi. All rights reserved.",
+    "developedBy": "Designed by",
+    "quickLinksTitle": "Quick Links",
+    "phoneNumbersTitle": "Phone Numbers",
+    "officeTitle": "G.P. Office",
+    "sarpanch": "Sarpanch",
+    "upSarpanch": "Up-Sarpanch",
+    "gpOfficer": "Gram Panchayat Officer",
+    "home": "Home",
+    "history": "History",
+    "officials": "Gram Panchayat Officials",
+    "implementedSchemes": "Implemented Schemes & Programs",
+    "photos": "Photos",
+    "notify": "Notify"
+  },
+  "loading": "Loading...",
+  "aboutPage": {
+    "pageTitle": "Proud History and Heritage of Our Shedgewadi..!",
+    "aboutTitle": "About Us",
+    "villageDescription1": "Shedgewadi is a progressive and enterprising village in Shirala taluka of Sangli district. This village is famous for its rich history, cultural heritage and social development.",
+    "villageDescription2": "The village has good facilities in terms of education, health, agriculture and social amenities. The citizens of the village are active in education, agriculture and business.",
+    "ourMission": "Our Mission: Our mission is to achieve comprehensive and sustainable development of Shedgewadi by providing excellent services to every citizen of the village.",
+    "totalPopulation": "Total Population",
+    "census2011": "(Census 2011)",
+    "male": "Male",
+    "female": "Female",
+    "families": "Families",
+    "literacyRate": "Literacy Rate",
+    "maleLiteracy": "Male Literacy",
+    "femaleLiteracy": "Female Literacy",
+    "transportTitle": "Transportation Facilities Connecting Shedgewadi",
+    "transportDescription": "Transportation facilities play a very important role in the progress of the village and the daily life of the citizens. According to 2011 statistics, Shedgewadi has a public ST bus stop. Also, private bus service and railway station option at Karad are available nearby.",
+    "busService": "Bus Service",
+    "publicBusStop": "Public ST Bus Stop",
+    "privateBusService": "Private Bus Service",
+    "regularTransport": "Regular Transport Facility",
+    "railwayFacility": "Railway Facility",
+    "karadRailwayStation": "Karad Railway Station",
+    "nearbyRailConnection": "Nearby Rail Connection",
+    "easyTravelFacility": "Easy Travel Facility",
+    "nearbyVillagesTitle": "Information About Nearby Villages of Shedgewadi",
+    "faqTitle": "Frequently Asked Questions About Shedgewadi",
+    "faq1": {
+      "question": "Where is Shedgewadi?",
+      "answer": "Shedgewadi is a village in Shirala taluka of Sangli district in Maharashtra state."
+    },
+    "faq2": {
+      "question": "What is the Gram Panchayat of Shedgewadi?",
+      "answer": "The Gram Panchayat of Shedgewadi is Shedgewadi Gram Panchayat, which plays an important role in the administration and overall development of the village. Establishment Date: 12/06/1989"
+    },
+    "faq3": {
+      "question": "What is the population of Shedgewadi according to 2011 census?",
+      "answer": "According to the 2011 census, the population of Shedgewadi is 1030, which includes 512 males and 518 females."
+    },
+    "faq4": {
+      "question": "How many families are there in Shedgewadi according to 2011 census?",
+      "answer": "According to the 2011 census, there are a total of 239 families in Shedgewadi village."
+    },
+    "faq5": {
+      "question": "What is the literacy rate of Shedgewadi according to 2011 census?",
+      "answer": "According to the 2011 census, the literacy rate in Shedgewadi village is 79.4%. The male literacy rate is 81%, while the female literacy rate is 78%."
+    },
+    "faq6": {
+      "question": "What is the pin code of Shedgewadi?",
+      "answer": "The pin code of Shedgewadi is 415405, which is used for postal service and delivery in the village."
+    },
+    "villageImage": "Shedgewadi Village",
+    "ourBeautifulVillage": "Our Beautiful and Progressive Village",
+    "transportImage": "Transportation Facilities",
+    "modernTransport": "Modern Transport and Communication Means"
+  },
+  "teamPage": {
+    "pageTitle": "Important Elected Contacts of Shedgewadi",
+    "officialsTitle": "Gram Panchayat Officials",
+    "officialsSubtitle": "Our Dedicated Leadership Team",
+    "membersTitle": "Gram Panchayat Members",
+    "membersSubtitle": "Our Dedicated Members",
+    "staffTitle": "Gram Panchayat Staff",
+    "staffSubtitle": "Our Dutiful Staff",
+    "officeContactTitle": "Office Contact Information",
+    "sarpanch": "Sarpanch",
+    "upSarpanch": "Up-Sarpanch",
+    "gpOfficer": "Gram Panchayat Officer",
+    "revenueOfficer": "Gram Revenue Officer",
+    "member": "Gram Panchayat Member",
+    "staff": "Gram Panchayat Staff",
+    "waterSupplyStaff": "Gram Panchayat Water Supply Supervisor",
+    "sanitationCoordinator": "Gram Panchayat Sanitation Coordinator",
+    "officialsNames": {
+      "sarpanch": "Shri. Tanaji Bapu Natulkar",
+      "upSarpanch": "Shri. Maruti Pandurang Shedge",
+      "gpOfficer": "Shri. Pranav Prakash Karvekar",
+      "revenueOfficer": "Shri. Sandeep Vasant Patankar"
+    },
+    "membersNames": {
+      "member1": "Shri. Digambar Auduti Shedge",
+      "member2": "Shri. Sunil Tukaram Shedge",
+      "member3": "Shri. Balasa Ramdas Shedge",
+      "member4": "Shri. Yogini Baluji Devai",
+      "member5": "Shri. Nikita Shankar Devai",
+      "member6": "Shri. Anuradha Namdas Dongare"
+    },
+    "staffNames": {
+      "staff1": "Shri. Suresh Sugandas Shedge",
+      "staff2": "Shri. Vijay Atmaram Shedge",
+      "staff3": "Shri. Lember Malsab Sonwane"
+    }
+  },
+  "galleryPage": {
+    "pageTitle": "Photos",
+    "progressiveVillage": "Shedgewadi - Progressive Village",
+    "description1": "Shedgewadi in Sangli district is a progressive, enterprising village known for its unity. Shedgewadi Gram Panchayat is constantly working for the overall development of the village, and effective initiatives are being implemented in various areas such as infrastructure, education, health, sanitation, water supply, agriculture, women empowerment, environmental conservation, water conservation and tree plantation.",
+    "description2": "Due to the active participation of the citizens of the village, Shedgewadi has made remarkable progress in the direction of development in a short period. Today Shedgewadi is known as a progressive village based on innovative initiatives and public participation.",
+    "glimpseText": "Here is a glimpse of various initiatives implemented in the village...!",
+    "gpInitiative": "Gram Panchayat Initiative",
+    "developmentWork": "Development Work",
+    "communityProgram": "Community Program",
+    "socialService": "Social Service",
+    "villageDevelopment": "Village Development Scheme",
+    "infrastructure": "Infrastructure",
+    "cleanlinessProgram": "Cleanliness Program",
+    "cleanliness": "Cleanliness",
+    "educationalInitiative": "Educational Initiative",
+    "education": "Education",
+    "agriculturalDevelopment": "Agricultural Development",
+    "agriculture": "Agriculture"
+  },
+  "navbar": {
+    "location": "Shedgewadi Po. Nathwade Taluka Shirala District Sangli 415405",
+    "logoTitle": "Gram Panchayat Shedgewadi",
+    "logoSubtitle": "Together, Let's Make Shedgewadi Bright",
+    "historicalFigures": {
+      "jijau": "Jijau",
+      "sambhaji": "Chh. Sambhaji Maharaj",
+      "tukaram": "Tukaram Maharaj",
+      "shahaji": "Shahaji Raje Bhosale",
+      "shivaji": "Shivaji Maharaj",
+      "shahu": "Shahu Maharaj",
+      "gandhi": "Mahatma Gandhi",
+      "ambedkar": "Dr. Babasaheb Ambedkar"
+    }
+  },
+  "vision": {
+    "title": "Vision",
+    "description": "Shedgewadi – To become a model village on the path of sustainable development with nature and culture, where every resident lives a happy, educated and progressive life."
+  },
+  "mission": {
+    "title": "Mission",
+    "description": "To make Shedgewadi a model village of education, development and overall empowerment."
+  },
+  "villages": {
+    "charan": "Charan",
+    "khirvade": "Khirvade",
+    "yelapur": "Yelapur",
+    "shirala": "Shirala",
+    "khujgaon": "Khujgaon",
+    "hategaon": "Hategaon"
+  }
+}
